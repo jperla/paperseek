@@ -10,7 +10,7 @@ In Community (or online under **Your own key**), open **Settings → Model APIs 
    - **Global providers:** OpenAI, Anthropic, Google Gemini, OpenRouter, TrustedRouter, NVIDIA NIM
    - **Regional providers:** DeepSeek, DashScope (Alibaba Bailian), SiliconFlow, Moonshot (Kimi), Zhipu (GLM), Volcengine (Doubao), Tencent Hunyuan, Baidu Qianfan, ModelScope, CSTCloud
    - **Local & custom endpoints:** **Ollama** (`http://127.0.0.1:11434/v1`) and **Custom**
-2. Select a preset model or enter any model ID supported by your provider, then enter your **API key**. For TrustedRouter, create a key in its [console](https://trustedrouter.com/console/api-keys?utm_source=paperseek) and find model IDs in its [public list](https://api.trustedrouter.com/v1/models).
+2. Select a preset model or enter any model ID supported by your provider, then enter your **API key**. For TrustedRouter, create a key in its [console](https://trustedrouter.com/console/api-keys) and find model IDs in its [public list](https://api.trustedrouter.com/v1/models).
 3. Optionally click **Test connection** to test the unsaved draft in memory, then click **Save**.
 4. Under **Defaults**, select connections for **Search and scoring** and **Review writing** (search scoring and review drafting can use separate model connections).
 
